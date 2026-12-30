@@ -9,12 +9,12 @@ import SitesList from './components/SitesList/SitesList.jsx'
 import SiteDetails from './components/SiteDetails/SiteDetails.jsx'
 import NotFound from './components/NotFound/NotFound.jsx';
 
-function App() {
+function App({ mode, onToggleMode }) {
 
   return (
     <>
     <Routes>
-      <Route path="/" element={<Layout/>}>
+      <Route path="/" element={<Layout mode={mode} onToggleMode={onToggleMode}/>}>
         <Route path="sites" element={<SitesList/>}/>
         <Route path="sites/:id" element={<SiteDetails/>}/>
         <Route path="*" element={<NotFound/>}/>
