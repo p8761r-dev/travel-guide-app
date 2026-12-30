@@ -51,12 +51,15 @@ function SiteDetails(){
 
     if (notFound) {
         return(
-            <Stack spacing={2} alignItems="flex_start">
-                <Alert severity="warning">האתר לא נמצא</Alert>
-                <Button component={Link} to="/sites" variant="outlined">
-                    חזרה לרשימת האתרים
-                </Button>
-            </Stack>
+            <>
+                <title>אתר לא נמצא - מדריך טיולים</title>
+                <Stack spacing={2} alignItems="flex_start">
+                    <Alert severity="warning">האתר לא נמצא</Alert>
+                    <Button component={Link} to="/sites" variant="outlined">
+                        חזרה לרשימת האתרים
+                    </Button>
+                </Stack>
+            </>
         );
     }
 
@@ -71,7 +74,7 @@ function SiteDetails(){
                     <Typography variant="h4" gutterBottom>{site.name}</Typography>
                     <Chip label={site.area} sx={{mb: 2}}/>
                     <Typography variant="body1" sx={{mb: 2}}>{site.description}</Typography>
-                    <button type="button" variant="outlined" onClick={() => navigate(-1)}>
+                    <button variant="outlined" onClick={() => navigate(-1)}>
                         חזרה
                     </button>
                 </CardContent>

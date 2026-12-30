@@ -16,8 +16,8 @@ function Layout({ mode, onToggleMode }){
             <Box>
                  <AppBar position="static">
                     <Toolbar sx={{ gap: 1}}>
-                        <Button color="inherit" component={NavLink} to="/" end>בית</Button>
-                        <Button color="inherit" component={NavLink} to="/sites">אתרים</Button>
+                        <Button color="inherit" component={NavLink} to="/" end style={getLinkStyle}>בית</Button>
+                        <Button color="inherit" component={NavLink} to="/sites" style={getLinkStyle}>אתרים</Button>
                         <Button color="inherit" onClick={onToggleMode}>{mode === 'light' ? 'מצב כהה' : 'מצב בהיר'}</Button>
                     </Toolbar>
                 </AppBar>
